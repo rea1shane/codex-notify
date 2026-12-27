@@ -7,6 +7,6 @@ Codex Notify is a self-hosted Telegram bot that monitors your Codex usage and se
 These choices keep the code simple and readable.
 
 - The app is designed to run only in a container. Running it directly on the host may pollute your local environment.
-- The app is hardcoded to monitor only the 5-hour and weekly usage periods. If OpenAI changes these periods, the code must be updated.
+- The app is hardcoded to monitor only the 5-hour and weekly usage periods. If these periods change, the code must be updated.
 - The app infers a reset when the remaining percentage increases between consecutive complete readings for the same usage period. This approach may miss a reset or detect one that never occurred.
 - If a poll returns an incomplete reading for a usage period or an incomplete list of available banked resets, the app skips the affected checks and leaves the corresponding stored data unchanged. As a result, related notifications or reminders may be delayed or missed.
