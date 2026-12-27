@@ -1,5 +1,7 @@
 # Codex Notify
 
+Codex Notify is a self-hosted Telegram bot that monitors your Codex usage and sends you notifications and reminders.
+
 ## Design notes
 
 These choices keep the code simple and readable.
