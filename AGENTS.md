@@ -1,4 +1,4 @@
-Follow the design decisions documented in [Design notes](README.md#design-notes).
+Follow the design decisions documented in [Design trade-offs](README.md#design-trade-offs).
 
 When the design or implementation depends on a specific behavior of an external system:
 
